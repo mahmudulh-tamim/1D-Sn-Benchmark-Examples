@@ -1,0 +1,6 @@
+/examples/*/mesh.txt
+/examples/*/input.txt
+/examples/*/Output_scalar_flux.txt
+/examples/*/make_input
+/examples/*/solution
+/tests/check
